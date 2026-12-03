@@ -1,6 +1,4 @@
-# RL for RAG: Reward Design for Grounded Answering and Abstention
-
-MSML635 · Group 5 — Dakshi Goel, Chaitanya Bagul, Aadit Man
+# RL for RAG: Reward Design for Reliable RAG
 
 We fine-tune **Qwen3-0.6B (LoRA)** with RL so a RAG system answers only when the retrieved
 evidence supports it, quotes evidence that really is in the passages, and abstains otherwise.
