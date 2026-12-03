@@ -1,0 +1,15 @@
+{
+  "experiment": "retrieval20_q4_g4_20261121_221924",
+  "retriever": "dense",
+  "train_size": 2000,
+  "val_size": 500,
+  "steps": 75,
+  "reward": "r2",
+  "generations": 4,
+  "accumulation": 32,
+  "max_prompt": 2048,
+  "max_completion": 512,
+  "probe_size": 32,
+  "eval_every": 5,
+  "save_every": 1
+}

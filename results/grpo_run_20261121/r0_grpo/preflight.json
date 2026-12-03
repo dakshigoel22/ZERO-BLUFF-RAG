@@ -1,0 +1,10 @@
+{
+  "mean_reward": 0.909375,
+  "reward_std": 0.9411128303104788,
+  "groups": 4,
+  "fraction_groups_zero_std": 0,
+  "has_learning_signal": true,
+  "format_valid_rate": 0.5,
+  "truncated_rate": 0,
+  "mean_completion_tokens": 17.0625
+}

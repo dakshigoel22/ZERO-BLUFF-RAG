@@ -1,0 +1,8 @@
+Model,Balanced accuracy,Answerable EM,Abstention,Format valid
+"Qwen3-0.6B, no RL",42.78,9.12,76.44,79.96
+R0 + GRPO,54.01,18.25,89.78,99.20
+R1 + GRPO,58.85,20.80,96.89,100.00
+R2 + GRPO,58.74,19.71,97.78,99.20
+R1 + DAPO,57.89,19.34,96.44,99.80
+R0 + DAPO,,,,
+R2 + DAPO,58.89,20.44,97.33,99.60

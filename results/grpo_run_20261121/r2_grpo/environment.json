@@ -1,0 +1,10 @@
+{
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "gpu_memory_gb": 14.56317138671875,
+  "transformers": "4.53.3",
+  "trl": "0.19.1",
+  "peft": "0.16.0",
+  "datasets": "4.4.1"
+}

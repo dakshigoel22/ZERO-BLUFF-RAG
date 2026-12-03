@@ -1,0 +1,39 @@
+{
+  "n": 32,
+  "n_answerable": 16,
+  "em_answerable": 0.0625,
+  "abstention_unanswerable": 1.0,
+  "balanced_accuracy": 0.53125,
+  "path_shares": {
+    "evidence": 0.375,
+    "llm": 0.625,
+    "invalid": 0.0
+  },
+  "format_valid_rate": 1.0,
+  "mean_rewards": {
+    "r0": 1.4287202380952382,
+    "r1": 1.4287202380952382,
+    "r2": 0.38223214285714285
+  },
+  "routing_by_class": {
+    "answerable": {
+      "evidence": 0.75,
+      "llm": 0.25,
+      "invalid": 0.0
+    },
+    "unanswerable": {
+      "evidence": 0.0,
+      "llm": 1.0,
+      "invalid": 0.0
+    }
+  },
+  "mean_completion_tokens": 21.53125,
+  "truncated_rate": 0,
+  "elapsed_s": 53.56920546299989,
+  "step": 75,
+  "inference_dtype": "torch.bfloat16",
+  "split_sha256": "ffb1ea78fca4e9df2f5a444efd47979823e4ca99d649c5cb948858c57b043a83",
+  "prompt_protocol": "chat_non_thinking_v1",
+  "max_prompt_length": 2048,
+  "max_new_tokens": 512
+}

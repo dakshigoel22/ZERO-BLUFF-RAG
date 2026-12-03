@@ -1,0 +1,17 @@
+{
+  "n": 32,
+  "path_shares": {
+    "evidence": 0.34375,
+    "llm": 0.65625,
+    "invalid": 0.0
+  },
+  "evidence_length_mean_tokens": 2.4545454545454546,
+  "fabricated_quote_rate": 0.09090909090909091,
+  "question_copy_rate": 0.0,
+  "mean_rewards": {
+    "r0": 1.4001217532467531,
+    "r1": 1.3844967532467531,
+    "r2": 0.3497321428571429
+  },
+  "numeric_only_evidence_rate": 0.9090909090909091
+}

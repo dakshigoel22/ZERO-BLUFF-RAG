@@ -1,0 +1,20 @@
+{
+  "retriever": "dense",
+  "top_k": 5,
+  "splits": {
+    "train": {
+      "requested": 2000,
+      "n": 2000,
+      "answerable": 1081,
+      "unanswerable": 919,
+      "sha256": "033628d36c506c2acfa7c82b09ffb58025cd7b91767f52db0a945c316857f2b1"
+    },
+    "val": {
+      "requested": 500,
+      "n": 500,
+      "answerable": 274,
+      "unanswerable": 226,
+      "sha256": "ffb1ea78fca4e9df2f5a444efd47979823e4ca99d649c5cb948858c57b043a83"
+    }
+  }
+}

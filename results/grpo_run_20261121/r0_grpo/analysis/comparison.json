@@ -1,0 +1,15 @@
+{
+  "n": 499,
+  "changed_responses": 240,
+  "improved": 60,
+  "regressed": 3,
+  "unchanged": 436,
+  "balanced_accuracy_delta": 0.12229521492295216,
+  "paired_bootstrap_95_ci": [
+    0.09174371451743715,
+    0.15340632603406326
+  ],
+  "bootstrap_draws": 2000,
+  "seed": 0,
+  "evaluation_protocol_verified": true
+}
